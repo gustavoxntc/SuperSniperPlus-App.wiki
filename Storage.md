@@ -5,7 +5,7 @@ SuperSniperPlus is designed to keep your workspace clean while ensuring you neve
 ## Where are my images saved?
 By default, all captures are automatically saved to your local application data folder to prevent cluttering your desktop:
 
-`%AppData%\Local\SuperSniperPlus\Capturas`
+`%AppData%\Local\SuperSniperPlus\Screenshot`
 
 ## Features
 * **Auto-Save:** Every time you click "Save & Copy", a unique PNG file is generated with a timestamp.
