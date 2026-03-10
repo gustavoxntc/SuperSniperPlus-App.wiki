@@ -1,22 +1,37 @@
-# Advanced Selection Tools
+# Basic Tools
 
-SuperSniperPlus includes a professional-grade selection engine. These tools allow you to isolate exact areas for cropping, blurring, or painting without going over the edges.
+SuperSniperPlus provides a versatile set of editing tools that appear dynamically. When you select a tool, a contextual floating toolbar will appear, allowing you to configure parameters like color, size, and opacity.
 
-## Selection Types
-1. **Rectangular Selection:** Draw a standard bounding box.
-2. **Freehand Lasso:** Draw freehand to outline complex objects.
-3. **Polygonal Lasso:** Click point-by-point to draw straight-edged shapes. (Right-click to cancel, click the starting point to close the polygon).
-4. **Magic Wand:** Click on a color to select all adjacent pixels of similar value.
-   * *Tip:* You can adjust the **Tolerance** on the floating toolbar. If it selects too much, lower the tolerance. If it selects too little, increase it.
+## Tool Categories
 
-## Painting Inside Selections (Clipping Masks)
-Drawing tools respect selection boundaries. If you have an active selection (indicated by a dashed line) and use the **Brush**, **Marker**, or **Highlighter**, the ink will be contained and will not bleed outside the selected area.
+### Move / Select
+The default state. Use this tool to click on any shape, text, or drawing on the canvas to move it, resize it, or rotate it.
+* **Transform:** When an object is selected, the floating toolbar displays options to rotate the object by 90 degrees or flip it horizontally/vertically.
 
-## Invert Selection
-If you have an object on a solid background, it is often easier to select the background using the Magic Wand. Once the background is selected:
-1. **Right-click** anywhere on the image.
-2. Click **"Invert Selection"**.
-3. Your object is now perfectly outlined. You can press `Ctrl + C` to copy it, or paint over it without affecting the background.
+### Text Tool
+Click anywhere on the canvas to create a text box.
+* **Customization:** The floating toolbar allows you to change the font family, font size, text color, background color, and toggle bold or italic styles.
+* **Transparency:** You can set the text background to be completely transparent or adjust its opacity using the color picker.
 
-## Multi-Selection
-You can select multiple separate areas at once by holding down the `Shift` key while using the marquee or lasso tools.
+### Shapes
+Draw structured geometric figures to highlight areas of your screenshot.
+* **Available Shapes:** Rectangle, Ellipse (Circle), Arrow, and Line.
+* **Customization:** Adjust both the Border Color and Fill Color. You can change the stroke thickness and the fill opacity (to create semi-transparent overlays) via the floating toolbar.
+
+### Freehand Drawing
+For annotations and marking.
+* **Available Brushes:** Pen, Marker, Highlighter, Brush, and Eraser.
+* **Customization:** The floating toolbar lets you adjust the brush size and opacity. 
+* **Highlighter:** By default, acts as a semi-transparent yellow marker, perfect for emphasizing text without hiding it.
+
+### Pixelate (Censor)
+Used to hide sensitive information like passwords, emails, or faces.
+* Draw a box over the area you want to censor.
+* Use the slider in the floating toolbar to adjust the intensity (block size) of the pixelation in real-time.
+
+## Modern Color Picker
+When clicking on any color option, the advanced Color Picker opens:
+* **Palette:** Quick access to standard and theme-friendly colors.
+* **Opacity Slider:** Adjust the alpha channel (transparency) of the selected color.
+* **Custom Hex:** Type or paste a specific HEX code.
+* **Eyedropper:** Click the eyedropper icon to freeze the screen and pick any exact color from your monitor using a precision magnifying glass.
